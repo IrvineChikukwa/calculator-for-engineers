@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#101215" />
+  <title>VS Cals — Calculator for Engineers</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <main class="main">
+      <header class="topbar">
+        <div class="brand"><strong>VS CALS</strong><small>CALCULATOR FOR ENGINEERS</small></div>
+        <div class="header-actions"><button id="units-top" class="outline-button" title="Open unit converter">⇄ <span>Units</span></button><button id="theme" class="icon-button" aria-label="Open settings" title="Settings"></button></div>
+      </header>
+      <div class="content" id="content"></div>
+    </main>
+    <nav id="nav" aria-label="Workspace navigation"></nav>
+  </div>
+  <dialog id="panel" class="panel-dialog"><div id="panel-content"></div></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
